@@ -1,0 +1,129 @@
+=== 1. BLOCKED N-QUEENS ===
+
+N = 4, fusha te bllokuara: 3
+H1: nyje=8, koha=0.000036 s
+  queen(1,3). queen(2,1). queen(3,4). queen(4,2).
+H2: nyje=6, koha=0.000047 s
+  queen(1,3). queen(2,1). queen(3,4). queen(4,2).
+H3: nyje=6, koha=0.000054 s
+  queen(1,3). queen(2,1). queen(3,4). queen(4,2).
+   # . Q .
+   Q # . .
+   . . . Q
+   . Q # .
+
+N = 8, fusha te bllokuara: 5
+H1: nyje=57, koha=0.000284 s
+  queen(1,2). queen(2,5). queen(3,7). queen(4,1). queen(5,3). queen(6,8). queen(7,6). queen(8,4).
+H2: nyje=149, koha=0.007053 s
+  queen(1,3). queen(2,6). queen(3,2). queen(4,7). queen(5,1). queen(6,4). queen(7,8). queen(8,5).
+H3: nyje=27, koha=0.001010 s
+  queen(1,2). queen(2,5). queen(3,7). queen(4,1). queen(5,3). queen(6,8). queen(7,6). queen(8,4).
+   # Q . . . . . .
+   . . # . Q . . .
+   . . . . . # Q .
+   Q . . . . . . .
+   . . Q # . . . .
+   . . . . . . . Q
+   . . . . . Q # .
+   . . . Q . . . .
+
+N = 4, fusha te bllokuara: 6
+H1: nyje=2, koha=0.000003 s
+  Nuk ka zgjidhje.
+H2: nyje=1, koha=0.000011 s
+  Nuk ka zgjidhje.
+H3: nyje=0, koha=0.000005 s
+  Nuk ka zgjidhje.
+
+=== 2. SAT ===
+CNF: 17000 variabla, 38310 klauzola
+Skedari: guests.cnf
+Modeli i shembullit eshte verifikuar ne cdo klauzole.
+SAT: ulja eshte valide.
+Tavolina  1: M1, M11, M21, M31, M41, M51, M61, M71, M81, M91 (5 B / 5 G)
+Tavolina  2: M2, M12, M22, M32, M42, M52, M62, M72, M82, M92 (5 B / 5 G)
+Tavolina  3: M3, M13, M23, M33, M43, M53, M63, M73, M83, M93 (5 B / 5 G)
+Tavolina  4: M4, M14, M24, M34, M44, M54, M64, M74, M84, M94 (5 B / 5 G)
+Tavolina  5: M5, M15, M25, M35, M45, M55, M65, M75, M85, M95 (5 B / 5 G)
+Tavolina  6: M6, M16, M26, M36, M46, M56, M66, M76, M86, M96 (5 B / 5 G)
+Tavolina  7: M7, M17, M27, M37, M47, M57, M67, M77, M87, M97 (5 B / 5 G)
+Tavolina  8: M8, M18, M28, M38, M48, M58, M68, M78, M88, M98 (5 B / 5 G)
+Tavolina  9: M9, M19, M29, M39, M49, M59, M69, M79, M89, M99 (5 B / 5 G)
+Tavolina 10: M10, M20, M30, M40, M50, M60, M70, M80, M90, M100 (5 B / 5 G)
+
+=== 3. KILLER SUDOKU ===
+Nyje: 1206, koha: 0.382170 s
+Zgjidhja:
+5 3 4 | 6 7 8 | 9 1 2
+6 7 2 | 1 9 5 | 3 4 8
+1 9 8 | 3 4 2 | 5 6 7
+------+-------+------
+8 5 9 | 7 6 1 | 4 2 3
+4 2 6 | 8 5 3 | 7 9 1
+7 1 3 | 9 2 4 | 8 5 6
+------+-------+------
+9 6 1 | 5 3 7 | 2 8 4
+2 8 7 | 4 1 9 | 6 3 5
+3 4 5 | 2 8 6 | 1 7 9
+Zgjidhje unike.
+
+=== 4. TORSO - ESA EXAMPLE ===
+Grafi: 10 nyje, 9 brinje
+
+Renditja fillestare (min-degree)
+t | Madhesia | Gjeresia
+   0 |       10 |        1
+   9 |        1 |        0
+
+Hill Climbing
+t | Madhesia | Gjeresia
+   0 |       10 |        1
+   9 |        1 |        0
+
+Simulated Annealing
+t | Madhesia | Gjeresia
+   0 |       10 |        1
+   9 |        1 |        0
+
+Pareto: rezultatet e kombinuara
+t | Madhesia | Gjeresia
+   0 |       10 |        1
+   9 |        1 |        0
+Koha: 0.003332 s; rezultati: torso_results.json
+
+=== 4. TORSO - GRAF SHTESE ===
+Grafi: 14 nyje, 22 brinje
+
+Renditja fillestare (min-degree)
+t | Madhesia | Gjeresia
+   0 |       14 |        4
+  10 |        4 |        3
+  11 |        3 |        2
+  12 |        2 |        1
+  13 |        1 |        0
+
+Hill Climbing
+t | Madhesia | Gjeresia
+   0 |       14 |        4
+   8 |        6 |        3
+   9 |        5 |        2
+  12 |        2 |        1
+  13 |        1 |        0
+
+Simulated Annealing
+t | Madhesia | Gjeresia
+   0 |       14 |        4
+   8 |        6 |        3
+   9 |        5 |        2
+  11 |        3 |        1
+  13 |        1 |        0
+
+Pareto: rezultatet e kombinuara
+t | Madhesia | Gjeresia
+   0 |       14 |        4
+   8 |        6 |        3
+   9 |        5 |        2
+  11 |        3 |        1
+  13 |        1 |        0
+Koha: 0.006257 s; rezultati: torso_example_results.json
